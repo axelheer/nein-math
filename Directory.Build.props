@@ -1,0 +1,18 @@
+<Project>
+
+  <PropertyGroup>
+    <AnalysisMode>All</AnalysisMode>
+    <AssemblyOriginatorKeyFile>..\..\NeinMath.snk</AssemblyOriginatorKeyFile>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <NoWarn>$(NoWarn);CA1014;CA1515;CA1716;CA1720;CA1825;CA5394;NU5105</NoWarn>
+    <SignAssembly>true</SignAssembly>
+    <TargetFrameworks>net11.0;net10.0;net48</TargetFrameworks>
+    <VersionPrefix>1.5.1</VersionPrefix>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+</Project>
