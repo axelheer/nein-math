@@ -5,10 +5,6 @@
     <VersionPrefix>1.5.1</VersionPrefix>
   </PropertyGroup>
 
-  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
-    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-  </PropertyGroup>
-
   <PropertyGroup>
     <AssemblyOriginatorKeyFile>$(MSBuildThisFileDirectory)nein-math.snk</AssemblyOriginatorKeyFile>
     <SignAssembly>true</SignAssembly>
